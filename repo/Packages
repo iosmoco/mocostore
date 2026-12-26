@@ -1,121 +1,184 @@
 Package: com.moco.appupdatewatcher
-Version: 1.0.0-1
-Architecture: iphoneos-arm64
+Name: App Update Watcher
+Description: 選択した App Store アプリのアップデートを通知します。
 Maintainer: moco
-Installed-Size: 416
+Author: moco
+Section: Tweaks
 Depends: preferenceloader
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/appupdatewatcher.json
+Architecture: iphoneos-arm64
+Version: 1.0.0-1
+Installed-Size: 416
 Filename: debs/com.moco.appupdatewatcher_1.0.0-1_iphoneos-arm64.deb
 Size: 50648
 MD5sum: 60015ceaf3b7fbe14ebc05d42db6ee36
 SHA1: 74f880d4aede98c22e7a976f5d69f4922fe0c930
 SHA256: e51d081c438afe434c6d3dac32a03ade4417bc044c4309ed73ec8430afba7ef7
-Section: Tweaks
-Description: 選択した App Store アプリのアップデートを通知します。
-Author: moco
-Name: App Update Watcher
-SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/appupdatewatcher.json
+SHA512: 27db2505cffba8bbfb9429f1cc2890851b7776f06755d327e792946b05951a24970b268d3643cdecd4fea6f1013010785f578f793ed03d1f1554ac07209e3d3e
 
 Package: com.moco.rootlesstheosinstaller
-Version: 1.0.0
-Architecture: iphoneos-arm64
+Name: Rootless Theos Installer
+Section: Development
 Maintainer: moco
-Installed-Size: 8
+Author: moco
 Depends: bash, curl, sudo, coreutils, xz-utils, git, theos-dependencies
+Description: Installs Theos and required SDKs on Procursus rootless devices
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/theos.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 8
 Filename: debs/com.moco.rootlesstheosinstaller_1.0.0_iphoneos-arm64.deb
 Size: 3124
 MD5sum: 05966ae5c7bec2a91fb477494bd9262a
 SHA1: adf0abadb616a22b87c7e52d55b91457cedeaafc
 SHA256: 591a3776a41fb872e1fc732e42b695c3ff25322baeb20ae27a215935ea091938
-Section: Development
-Description: Installs Theos and required SDKs on Procursus rootless devices
-Author: moco
-Name: Rootless Theos Installer
-SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/theos.json
+SHA512: 2923e172adc5171cbd2760adbaec210ec56c258b7092e08e90bbd0bdceb77d8f35bc6d44210ab6037139ee118981bca7404de09167a452f594a1e56833f1f5d6
 
 Package: com.moco.siriscape
-Version: 0.0.6
-Architecture: iphoneos-arm64
+Name: SiriScape
+Description: Siri用のカスタムアニメーション背景
 Maintainer: moco
-Installed-Size: 13560
+Author: moco
+Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000)
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/siriscape.json
+Icon: https://iosmoco.github.io/mocostore/repo/images/siriscape_icon.png
+Architecture: iphoneos-arm64
+Version: 0.0.6
+Installed-Size: 13560
 Filename: debs/com.moco.siriscape_0.0.6_iphoneos-arm64.deb
 Size: 13306238
 MD5sum: 8f7e73a3044489436a1d6b5aa1eb0c06
 SHA1: 2ae363e7a5b1f84f12f6d1eaadd338fa1ac743d1
 SHA256: 20f0fed61850978bdaa7f5ae8c47d455d681b4933a25e60186ebbd5c42096e7f
-Section: Tweaks
-Description: Siri用のカスタムアニメーション背景
-Author: moco
-Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
-Icon: https://iosmoco.github.io/mocostore/repo/images/siriscape_icon.png
-Name: SiriScape
-SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/siriscape.json
+SHA512: 5661b0746a5d039f468da2d00126ce2c947b767e849acdc2f65c857581e52146ad094c96ff809bf1f96a773b77e9368454a2d43a91dddcb4f1f87f1c9d367179
 
 Package: offsetflux
-Version: 1.0.3
-Architecture: iphoneos-arm64
-Maintainer: moco
-Installed-Size: 10220
+Name: Address Patcher
 Depends: mobilesubstrate
+Description: アドレスやHEXを変更して色々試してみることができます。
+Maintainer: moco
+Author: moco
+Section: Tweaks
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/addresspatcher.json
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Installed-Size: 10220
 Filename: debs/offsetflux_1.0.3_iphoneos-arm64.deb
 Size: 4058122
 MD5sum: c396408aa549f3302e9a319149afa90d
 SHA1: 225de3d23222627031a020452e8d0a28876ec70f
 SHA256: ee8136ab2191f5501a1088287f9834ce237352bda7bac7b0ebe6989a83ea57f6
-Section: Tweaks
-Description: アドレスやHEXを変更して色々試してみることができます。
-Author: moco
-Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
-Name: Address Patcher
-SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/addresspatcher.json
-
-Package: tsumtsum
-Version: 12.12.0
-Architecture: iphoneos-arm64
-Maintainer: moco
-Installed-Size: 6208
-Filename: debs/tsumtsum_12.12.0_iphoneos-arm64.deb
-Size: 1382588
-MD5sum: e896efff252fd90696df10ba33cbe6d1
-SHA1: 1660804ead60a6d460b6777d79e3682ecdc36e0b
-SHA256: 7ad59d6bead04daefcf611581651cb460102a87c21fc20d3e0760db3ba94e23d
-Section: Tweaks
-Description: 全てのルートレスデバイスと互換性があります。
-Author: moco
-Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
-Name: TsumTsum M0C0 MENU
-SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.json
+SHA512: a532abdeb72805793afcfefc1cef5f58967d287761cfe9029c759382af7ca83651954ae0d44096f4e7a6b227481fabb1b28edbc440de74cf190df75a5f489368
 
 Package: tsumtsum.glasschampagne
-Version: 12.12.0
-Architecture: iphoneos-arm64
+Name: TsumTsum Glass Champagne
+Description: すべてのルートレスデバイスと互換性があります。
 Maintainer: moco
+Author: moco
+Section: Tweaks
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/champagne.json
+Architecture: iphoneos-arm64
+Version: 12.12.0
 Installed-Size: 11460
 Filename: debs/tsumtsum.glasschampagne_12.12.0_iphoneos-arm64.deb
 Size: 6661066
 MD5sum: 512061a3d2634852281785c775b034cf
 SHA1: 88e1daa1b86b8d43321095068748bd1e7678c5c8
 SHA256: 43618ca1b9a9c63520efdfee354a68bba8c66b545a50fdd391c7b9da689779e4
-Section: Tweaks
-Description: すべてのルートレスデバイスと互換性があります。
-Author: moco
-Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SHA512: c70232e3e39a3dea9a9ea07cd028b9f0533c024e2304c843ad355c2e9a21e72ee2800caedaa9467e9c6abdadbf921d7d2a7e1ddb6ef1df08b1d65b1d56fd609e
+
+Package: tsumtsum.glasschampagne
 Name: TsumTsum Glass Champagne
+Description: すべてのルートレスデバイスと互換性があります。
+Maintainer: moco
+Author: moco
+Section: Tweaks
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
 SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/champagne.json
+Architecture: iphoneos-arm64
+Version: 13.1.0
+Installed-Size: 11460
+Filename: debs/tsumtsum.glasschampagne_13.1.0_iphoneos-arm64.deb
+Size: 6658886
+MD5sum: 67aecba6e370e15d28b38a5dc62d3b2c
+SHA1: e15a18f4d826b6d5aad6cd7452a134c200071134
+SHA256: 181375caaf0f38254aa9d208dae747e1f154c20bc44e58b928bf2223b7c81fdc
+SHA512: d672d781680914c85942c0926e18935d7918bc468cb2cbb2d665df3c052052d7b5a404157b9f12f68e116cea617554443c96602110dadf06864e2a5f236bd8ed
 
 Package: tsumtsum.glasscherry
-Version: 12.12.0
-Architecture: iphoneos-arm64
+Name: TsumTsum Glass Cherry
+Description: すべてのルートレスデバイスと互換性があります。
 Maintainer: moco
+Author: moco
+Section: Tweaks
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/cherry.json
+Architecture: iphoneos-arm64
+Version: 12.12.0
 Installed-Size: 7544
 Filename: debs/tsumtsum.glasscherry_12.12.0_iphoneos-arm64.deb
 Size: 2640870
 MD5sum: 1e38cb3da61891317d561468d4283876
 SHA1: b1a9093c76c1f447c609dda3e9bfbe0a681f4d8f
 SHA256: c72c0eeb3f8e37d38f0a44a82ec2cf226ed2cfde71e69a69ce00629e36f28aa4
-Section: Tweaks
-Description: すべてのルートレスデバイスと互換性があります。
-Author: moco
-Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SHA512: b0e4ca4f92986f19771b4a3cce6914f67ddea2656f3ce0ca37a3211cb2f3c99d5308ace5368d6abf97dcc3cf3bafa21988b19146f63c8dc339845d967d4b3cd7
+
+Package: tsumtsum.glasscherry
 Name: TsumTsum Glass Cherry
+Description: すべてのルートレスデバイスと互換性があります。
+Maintainer: moco
+Author: moco
+Section: Tweaks
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
 SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/cherry.json
+Architecture: iphoneos-arm64
+Version: 13.1.0
+Installed-Size: 7544
+Filename: debs/tsumtsum.glasscherry_13.1.0_iphoneos-arm64.deb
+Size: 2641560
+MD5sum: eebc5463164c578908f2017c561dbdf4
+SHA1: 3dc267150064235b05b0f50cf735f6dc5d27af80
+SHA256: 02249f649635114b14f5f354f0e57a7f04b52a48e3783a1d2538c082a854cad0
+SHA512: 46bce4760cc855933b841933aad2d7dbbe400be3db66de263838487993d67e65c53e5aa16cd06a9f758be4a517f040ec59067f95c8e26698e4d43e7007eb13d2
+
+Package: tsumtsum
+Name: TsumTsum M0C0 MENU
+Description: 全てのルートレスデバイスと互換性があります。
+Maintainer: moco
+Author: moco
+Section: Tweaks
+Homepage:
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.json
+Architecture: iphoneos-arm64
+Version: 12.12.0
+Installed-Size: 6208
+Filename: debs/tsumtsum_12.12.0_iphoneos-arm64.deb
+Size: 1382588
+MD5sum: e896efff252fd90696df10ba33cbe6d1
+SHA1: 1660804ead60a6d460b6777d79e3682ecdc36e0b
+SHA256: 7ad59d6bead04daefcf611581651cb460102a87c21fc20d3e0760db3ba94e23d
+SHA512: aabf8c1f1528c9d216c0dae106931b8c97039e9f34129d179df871d8ac8e14d8bb6c9ba50b71bb204c9f70b29fd3e1ad4276d18cbd19ea6a332e0a8d46c2232c
+
+Package: tsumtsum
+Name: TsumTsum M0C0 MENU
+Description: 全てのルートレスデバイスと互換性があります。
+Maintainer: moco
+Author: moco
+Section: Tweaks
+Homepage:
+Depiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.html
+SileoDepiction: https://iosmoco.github.io/mocostore/repo/depiction/moco.json
+Architecture: iphoneos-arm64
+Version: 13.1.0
+Installed-Size: 6208
+Filename: debs/tsumtsum_13.1.0_iphoneos-arm64.deb
+Size: 1382024
+MD5sum: bb101c7d234687f59a4e7e0dc4604b0a
+SHA1: cfcd49d5886a437b2b5cb0db129f6bffe40a6ca3
+SHA256: daa4ba79f29989eb78ed24b669bfb12aba2629ff0a9692277c58e9fb059184c3
+SHA512: f1488ad2f5d25bd639c62c9a917bdde320a609a29a4aa9deab296f53b05e40c7c03488459c931852f456fb96fa7abc7d6dbcb09af9a7293a45831f28e5d7c159
